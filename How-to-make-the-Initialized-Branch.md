@@ -8,6 +8,6 @@
 * npm start
 
 # Installed npm packages used
-* npm i boostrap
+* npm i bootstrap
 * npm i react-router-dom
 * npm i reactstrap
