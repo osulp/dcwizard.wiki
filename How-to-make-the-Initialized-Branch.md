@@ -1,5 +1,5 @@
 # How to create App
-* npm i create-react-app
+* npm i create-react-app (this installs a lot of the dependencies needed in the package.json and many other files needed.)
 * create-react-app application
 * cd application
 * npm start
