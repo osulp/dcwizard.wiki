@@ -1,0 +1,13 @@
+# How to create App
+* npm i create-react-app
+* create-react-app application
+* cd application
+* npm start
+
+# How to start and host on to local host
+* npm start
+
+# Installed npm packages used
+* npm i boostrap
+* npm i react-router-dom
+* npm i reactstrap
