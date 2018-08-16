@@ -152,8 +152,7 @@ For example for questionid of  “/Q1_2”, its past questions are “/” which
 • !!("optionid1":{
          "option":"Yes",
          "nextsteptype":1,
-         "nextstepcontent":"/Q1_2_1",
-         "clearsteps":["/Q1_2_1","/Q1_2_1_1" ]
+         "nextstepcontent":"/Q1_2_1"
    }) 
 - This one is very important since it holds a lot of steps. I will be separating each one into bullet points. For this one, this is "optionid1" key holds all the data for the first option choice. This means that if there is another option we will call it "optionid2", and if there is another then "optionid3" and so forth. The values each optionids hold are "option", "nextsteptype", "nextstepcontent", and "clearsteps". These values will be the same with every optionid1, 2, 3, etc. It holds these values by encapsulating them in a {} as shown above.
 
