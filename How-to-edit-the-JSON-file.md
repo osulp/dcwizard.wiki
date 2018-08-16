@@ -8,7 +8,7 @@
 
 ### By Sam Young
 
-**** Disclaimer: This is a rough draft and still will have a lot of changes added on as the application is being completed. Please don’t hesitate to e-mail me at youngsam@oregonstate.edu or message me on Slack if there is any questions.
+**Disclaimer: This is a rough draft and still will have a lot of changes added on as the application is being completed. Please don’t hesitate to e-mail me at youngsam@oregonstate.edu or message me on Slack if there is any questions.**
 
 
 
