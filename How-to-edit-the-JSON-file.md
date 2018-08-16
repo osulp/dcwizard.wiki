@@ -92,23 +92,7 @@ Also, it’s important to note that in JSON file, you don’t include a comma fo
 The title Type is currently formatted like this:
 ______________________________________________________________________________
 
-1.    {
-1.       "__comment__":"This section, denoted and seperated by the two brackets {}, is used just for the home page. This is where the JSON 'editor' will add more questions types when needed.",
-1.       "questionid":"/",
-1.       "option":[
-1.          "Me With Others",
-1.          "Others With Me",
-1.          "Me With Me"
-1.       ],
-1.       "optionlink":[
-1.          "/Q1_1",
-1.          "/Q2_1",
-1.          "/Q3_1"
-1.       ],
-1.       "questionorigin":[
-
-1.       ]
-1.    },
+  ![](https://i.gyazo.com/7eeabd57d965227f27487ba50164853f.png)
 _________________________________________________________________________
 Description: You should only be editing this data type and not be making any more new ones because there is only one title type throughout the whole application. This one is relatively simple compared to the Question Type. 
 
@@ -146,34 +130,7 @@ Note: The way it is set up Me With Others has Q1… as the start, Others with me
 ## Question type:
 The Question Type is currently formatted like this:
 ______________________________________________________________________________
-   {
-      "questionid":"/Q1_2",
-      "question":"Does the data have a license?",
-      "explanation":"If a license has been applied to a copyrighted work that includes terms of use, you are expected to abide the license and its terms.  A license usually consists of a sentence like \"this dataset is licensed under a Creative Commons Attribution license\". It may also appear abbreviated like \"Licensed as CC-BY\". ",
-      "numoptions":2,
-      "explanationresources":"Creative commons licenses: https://creativecommons.org/licenses/",
-      "questionorigin":[
-         "/",
-         "/Q1_1"
-      ],
-      "optionid1":{
-         "option":"Yes",
-         "nextsteptype":1,
-         "nextstepcontent":"/Q1_2_1",
-         "clearsteps":[
-            "/Q1_2_1",
-            "/Q1_2_1_1"
-         ]
-      },
-      "optionid2":{
-         "option":"No",
-         "nextsteptype":1,
-         "nextstepcontent":"/Q1_2_2",
-         "clearsteps":[
-            "/Q1_2_2"
-         ]
-      }
-   },
+  ![](https://i.gyazo.com/df1100b2b5086c868991333d4d96e188.png)
 ______________________________________________________________________________
 Description: This data type is what will hold your questions, where it will lead to, and where it originated from. I will be listing out what each lines means and why you need it. Every Question type will always have the same Key variables. You shouldn’t be adding any more Key types. 
 
@@ -203,22 +160,12 @@ For example for questionid of  “/Q1_2”, its past questions are “/” which
 ◦   ("option":"Yes") - This Key variable "option" that holds the option name of the optionid. In this case the option would be “Yes” since it is a yes or no question.
 ◦ ("nextsteptype":1) - This Key variable "nextsteptype" that holds the next step type of the question. If the value is a 1 that means the next step is another question, if the value is a 0 then the next step is a finished question. (Currently in the Javascript code this doesn’t do anything but it is good to keep to keep track of what type of question it will be).
 ◦ ("nextstepcontent":"/Q1_2_1") - This Key variable "nextstepcontent" that holds the next step of the question. That means the value will be the direct next step if you click this option. For example, in this case if you click “yes” from “/Q1_2”, it will lead to “/Q1_2_1”.  This is very important the slash is included so it will lead the user to the correct next step in the URL.
-◦ !!!!("clearsteps":["/Q1_2_1","/Q1_2_1_1" ]) - This Key variable “clearsteps” is VERY IMPORTANT to have. This step is used to delete past choices when the user wants to change their answer. For this, you have to include all the steps that are in front of the choice and even branches from it. This is to make sure that when changing user input at a certain step, it deletes the choices that are past that question.
-
- In this case, the future choices are "/Q1_2_1" and "/Q1_2_1_1". This is because the future steps are /Q1_2_1 which is a direct future step, and also /Q1_2_1_1 which is the future step of /Q1_2_1.
-
-
 
 
 ## Finished type:
 The Finished Type is currently formatted like this:
 ______________________________________________________________________________
-   {
-      "__comment__":"This section is created for when the question is at its end goal. Every one is formatted the same and should be used accordingly. Any other questions can be noted in the documentation",
-      "questionid":"/Q1_2_1_yes_done",
-      "questionorigin":["/", "/Q1_1", "/Q1_2", "/Q1_2_1"],
-      "finished":"Excellent! Hopefully you now know exactly what you can and cannot do with the dataset. "
-   },
+![](https://i.gyazo.com/edd33115216cd889603097b8f6475e77.png)
 ______________________________________________________________
 Description: This data type is for the last step of a question path. This one is relatively simple compared to the question types because it only holds 3 Key variables (4 if you count the __comment__). 
 
