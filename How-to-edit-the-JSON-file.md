@@ -154,7 +154,7 @@ For example for questionid of  “/Q1_2”, its past questions are “/” which
          "nextsteptype":1,
          "nextstepcontent":"/Q1_2_1"
    }) 
-- This one is very important since it holds a lot of steps. I will be separating each one into bullet points. For this one, this is "optionid1" key holds all the data for the first option choice. This means that if there is another option we will call it "optionid2", and if there is another then "optionid3" and so forth. The values each optionids hold are "option", "nextsteptype", "nextstepcontent", and "clearsteps". These values will be the same with every optionid1, 2, 3, etc. It holds these values by encapsulating them in a {} as shown above.
+- This one is very important since it holds a lot of steps. I will be separating each one into bullet points. For this one, this is "optionid1" key holds all the data for the first option choice. This means that if there is another option we will call it "optionid2", and if there is another then "optionid3" and so forth. The values each optionids hold are "option", "nextsteptype", and "nextstepcontent. These values will be the same with every optionid1, 2, 3, etc. It holds these values by encapsulating them in a {} as shown above.
 
 ◦   ("option":"Yes") - This Key variable "option" that holds the option name of the optionid. In this case the option would be “Yes” since it is a yes or no question.
 ◦ ("nextsteptype":1) - This Key variable "nextsteptype" that holds the next step type of the question. If the value is a 1 that means the next step is another question, if the value is a 0 then the next step is a finished question. (Currently in the Javascript code this doesn’t do anything but it is good to keep to keep track of what type of question it will be).
