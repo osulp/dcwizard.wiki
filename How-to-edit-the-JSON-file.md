@@ -91,24 +91,24 @@ Also, it’s important to note that in JSON file, you don’t include a comma fo
 ## Title type:
 The title Type is currently formatted like this:
 ______________________________________________________________________________
-   {
-      "__comment__":"This section, denoted and seperated by the two brackets {}, is used just for the home page. This is where the JSON 'editor' will add more questions types when needed.",
-      "questionid":"/",
-      "option":[
-         "Me With Others",
-         "Others With Me",
-         "Me With Me"
-      ],
-      "optionlink":[
-         "/Q1_1",
-         "/Q2_1",
-         "/Q3_1"
-      ],
-      "questionorigin":[
+`   {`
+      `"__comment__":"This section, denoted and seperated by the two brackets {}, is used just for the home page. This is where the JSON 'editor' will add more questions types when needed.",`
+      `"questionid":"/",`
+      `"option":[`
+         `"Me With Others",`
+         `"Others With Me",`
+         `"Me With Me"`
+      `],`
+      `"optionlink":[`
+         `"/Q1_1",`
+         `"/Q2_1",`
+         `"/Q3_1"`
+      `],`
+      `"questionorigin":[`
 
-      ]
-   },
-______________________________________________________________________________
+      `]`
+   `},`
+`_____`_________________________________________________________________________
 Description: You should only be editing this data type and not be making any more new ones because there is only one title type throughout the whole application. This one is relatively simple compared to the Question Type. 
 
 *"__comment__": Refer to Note Above about what this is for.
